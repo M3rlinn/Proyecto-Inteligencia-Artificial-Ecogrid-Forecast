@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+lightgbm
+shap
+streamlit
+requests
+joblib
+kagglehub
